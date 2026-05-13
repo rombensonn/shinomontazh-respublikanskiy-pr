@@ -1,0 +1,3 @@
+backend/logs/*.log
+backend/logs/*.json
+.DS_Store

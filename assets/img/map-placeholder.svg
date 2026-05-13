@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="title desc">
+  <title id="title">Схема маршрута до шиномонтажа</title>
+  <desc id="desc">Нейтральная схема карты с отметкой места для будущей ссылки на Яндекс.Карты.</desc>
+  <rect width="920" height="420" rx="18" fill="#f8fafc"/>
+  <path d="M-20 104c160 34 258 26 394-20 104-36 196-34 314 20 78 36 150 48 252 24" fill="none" stroke="#dbeafe" stroke-width="44"/>
+  <path d="M-20 314c134-42 248-36 360 18 98 48 224 44 338-8 84-38 158-42 262-12" fill="none" stroke="#ffedd5" stroke-width="42"/>
+  <path d="M92 70v290M282 24v360M530 40v338M760 22v360" stroke="#e5e7eb" stroke-width="10"/>
+  <path d="M42 210h824M92 96h704M168 330h614" stroke="#e5e7eb" stroke-width="10"/>
+  <g transform="translate(444 128)">
+    <path d="M56 0c31 0 56 24 56 55 0 47-56 111-56 111S0 102 0 55C0 24 25 0 56 0z" fill="#ea580c"/>
+    <circle cx="56" cy="55" r="22" fill="#ffffff"/>
+  </g>
+  <rect x="44" y="34" width="270" height="58" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <path d="M72 63h198" stroke="#94a3b8" stroke-width="12" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-labelledby="title desc">
+  <title id="title">Колесо на шиномонтажном посту</title>
+  <desc id="desc">Аккуратная иллюстрация колеса, инструмента и чистого рабочего места шиномонтажа.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#111827" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect x="34" y="34" width="832" height="612" rx="30" fill="url(#panel)" stroke="#fed7aa" stroke-width="2"/>
+  <path d="M112 144h288M112 190h210M112 236h166" stroke="#d1d5db" stroke-width="18" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <circle cx="456" cy="356" r="172" fill="#111827"/>
+    <circle cx="456" cy="356" r="129" fill="#f9fafb"/>
+    <circle cx="456" cy="356" r="82" fill="#1f2937"/>
+    <circle cx="456" cy="356" r="34" fill="#f97316"/>
+    <g fill="none" stroke="#374151" stroke-width="16" stroke-linecap="round">
+      <path d="M456 236v66"/>
+      <path d="M456 410v66"/>
+      <path d="M336 356h66"/>
+      <path d="M510 356h66"/>
+      <path d="M371 271l47 47"/>
+      <path d="M494 394l47 47"/>
+      <path d="M541 271l-47 47"/>
+      <path d="M418 394l-47 47"/>
+    </g>
+  </g>
+  <g transform="translate(570 160)">
+    <rect width="190" height="96" rx="14" fill="#111827"/>
+    <path d="M28 32h134M28 64h88" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+    <circle cx="158" cy="64" r="12" fill="#f97316"/>
+  </g>
+  <g transform="translate(628 440)">
+    <rect x="0" y="0" width="142" height="56" rx="10" fill="url(#orange)"/>
+    <path d="M28 28h86" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M160 524h560" stroke="#cbd5e1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M172 526l44-112 66 112M204 444h56" fill="none" stroke="#2563eb" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M688 94v62M719 125h-62" stroke="#f97316" stroke-width="14" stroke-linecap="round"/>
+</svg>
